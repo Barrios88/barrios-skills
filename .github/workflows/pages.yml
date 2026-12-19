@@ -27,6 +27,14 @@ jobs:
           python3 scripts/sync-catalog-descriptions.py
           cp catalog/skills.json docs/data/skills.json
           python3 scripts/build-skill-zips.py
+      # Broken internal links or #anchors fail the build, so nothing is deployed.
+      # Links to the course site are checked too, as warnings only.
+      - name: Check links
+        run: >
+          python3 scripts/check-links.py docs
+          --self-url https://johnmbarrios.com/barrios-skills/
+          --self-url https://barrios88.github.io/barrios-skills/
+          --cross-site https://johnmbarrios.com/claude-code-accounting/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
