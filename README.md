@@ -70,6 +70,7 @@ MCP servers are **not** skills. They require installation, MCP registration, and
 |-------|--------------|
 | [stata-regression](skills/econometrics/stata-regression) | Run regression analyses in Stata with publication-ready output tables |
 | [wrds](skills/econometrics/wrds) | Query WRDS — Compustat, CRSP, TRACE, TAQ — with agent-ready filters |
+| [course-tutor](skills/research-tools/course-tutor) | Tutor for the [Claude Code for Accounting Research](https://johnmbarrios.com/claude-code-accounting/) course on your own project. Maintained in the course repo; copy updates from there. |
 | [sec-edgar](skills/research-tools/sec-edgar) | SEC filings, XBRL, and Form 4 for accounting/finance research |
 | [pyfixest](skills/econometrics/pyfixest) | Fast high-dimensional FE regression in Python (fixest-like) |
 | [econ-write](skills/writing-and-review/econ-write) | Cochrane/McCloskey/Shapiro-style drafting for econ, finance, accounting |

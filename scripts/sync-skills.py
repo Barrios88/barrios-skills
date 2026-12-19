@@ -47,6 +47,7 @@ CATEGORY_MAP = {
     "paper-2-acfin-web": "research-tools",
     "research-ideation": "research-tools",
     "research-lookup": "research-tools",
+    "course-tutor": "research-tools",
     "sec-edgar": "research-tools",
     "web-scrape": "research-tools",
     "academic-paper-writer": "writing-and-review",
