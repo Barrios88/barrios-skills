@@ -247,6 +247,7 @@
         <a href="skills.html">All skills</a>
         <a href="index.html#mcp">MCP</a>
         <a href="index.html#install">Install</a>
+        <a href="https://johnmbarrios.com/claude-code-accounting/">Course</a>
         <a href="https://github.com/Barrios88/barrios-skills">GitHub</a>
       </nav>
     </div>
@@ -259,6 +260,7 @@
         <p class="eyebrow">John Barrios · empirical workflow</p>
         <h1>Accounting research pipeline: skills, MCP, and verification</h1>
         <p class="lead">Skills teach <strong>how</strong> — Compustat filters, CIK discipline, attrition rows. MCP servers run <strong>live access</strong> — authenticated WRDS queries, EDGAR filings, macro series, with credentials in <code>.env</code> and never in chat. Neither replaces <strong>verification</strong>: agents make pipelines cheap to produce, and the costly part stays yours.</p>
+        <p class="lead">Each stage below links to the related sections of the self-study course <a href="https://johnmbarrios.com/claude-code-accounting/" style="color:#fff;text-decoration:underline">Claude Code for Accounting Research</a>.</p>
         <!-- Inline SVG derived from assets/figures/pipeline/FIG-P01_empirical_loop_stages.svg
              (standalone file kept unchanged); inlined so each stage node links to its #stage-N card. -->
         <figure class="fig">
@@ -502,6 +504,10 @@
               <span class="chip"><a class="chip-name" href="skills.html?q=citation-management"><code>citation-management</code></a><a class="chip-dl" href="downloads/skills/citation-management.zip" download aria-label="Download citation-management zip">↓</a></span>
             </div>
           </div>
+          <div class="tools-row">
+            <span class="tools-label">Course sections</span>
+            <span class="mcp-none"><a href="https://johnmbarrios.com/claude-code-accounting/modules/01-foundations.html#the-accounting-research-workflow-map">Module 1: the research workflow map</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/03-edgar-text.html#a-second-skill-reading-a-paper-the-same-way-every-time">Module 3: reading a paper the same way every time</a></span>
+          </div>
           <div class="verify-gate">
             <span class="gate-label">Verify this</span>
             <p>Name the identifying variation and the unit of observation (firm–year, filing, event) in one sentence. If you cannot, do not open a data session yet.</p>
@@ -536,6 +542,10 @@
             <span class="tools-label">MCP</span>
             <span class="mcp-none">None at prompt-writing time; MCP comes online in stage 3. Install <code>wrds</code> / <code>sec-edgar</code> here so the prompt carries the iron laws and CIK discipline from the start.</span>
           </div>
+          <div class="tools-row">
+            <span class="tools-label">Course sections</span>
+            <span class="mcp-none"><a href="https://johnmbarrios.com/claude-code-accounting/modules/02-empirical-loop.html#the-opening-prompt-template">Module 2: the opening-prompt template</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/02-empirical-loop.html#reproducibility-as-code-not-chat-lore">Module 2: reproducibility as code</a></span>
+          </div>
           <div class="verify-gate">
             <span class="gate-label">Verify this</span>
             <p>Paste the six headings. Fill in every blank an agent would have to guess: years, tags, filters, join key, filename.</p>
@@ -569,6 +579,10 @@
           <div class="callout callout-warn">
             <strong>Credentials live in <code>.env</code>, never in chat.</strong> The MCP server reads <code>WRDS_USERNAME</code> and related variables from an env file with <code>chmod 600</code>. If a password ever appears in a prompt or a log, rotate it.
           </div>
+          <div class="tools-row">
+            <span class="tools-label">Course sections</span>
+            <span class="mcp-none"><a href="https://johnmbarrios.com/claude-code-accounting/labs/day4.html#live-track">Module 4 lab: pull and save a WRDS extract</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/04-wrds-mcp-scale.html#the-iron-laws-four-filters-mandatory-every-time">Module 4: the iron laws</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/04-wrds-mcp-scale.html#inspect-before-you-trust-the-rationalization-table">Module 4: inspect before you trust</a></span>
+          </div>
           <div class="verify-gate">
             <span class="gate-label">Verify this</span>
             <p>Four inspections before trusting any extract: (1) row count vs an expectation written down beforehand, (2) a sample of rows, (3) null check on the analysis columns, (4) date-range min/max. Compustat SQL must include <code>indfmt='INDL'</code>, <code>datafmt='STD'</code>, <code>popsrc='D'</code>, <code>consol='C'</code>. CRSP share-type and exchange filters are manual. Never assume a helper applied them.</p>
@@ -594,6 +608,10 @@
           <div class="tools-row">
             <span class="tools-label">MCP</span>
             <span class="mcp-none">None. Scripts on disk. Stata-MCP is optional if cleaning runs in Stata interactively (see the <a href="index.html#mcp">MCP install guide</a>).</span>
+          </div>
+          <div class="tools-row">
+            <span class="tools-label">Course sections</span>
+            <span class="mcp-none"><a href="https://johnmbarrios.com/claude-code-accounting/modules/02-empirical-loop.html#sec-fsds-anatomy-two-files-and-one-key">Module 2: two files and one key</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/04-wrds-mcp-scale.html#check-the-link-before-you-trust-the-n">Module 4: check the link</a></span>
           </div>
           <div class="verify-gate">
             <span class="gate-label">Verify this</span>
@@ -622,6 +640,10 @@
               <a class="mcp-badge" href="sec-edgar-mcp.html">SEC EDGAR MCP: filings, Form 4, XBRL</a>
             </div>
           </div>
+          <div class="tools-row">
+            <span class="tools-label">Course sections</span>
+            <span class="mcp-none"><a href="https://johnmbarrios.com/claude-code-accounting/modules/03-edgar-text.html#edgar-mechanics-and-front-loading-the-facts-that-matter">Module 3: EDGAR mechanics</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/03-edgar-text.html#pipeline-robustness-cache-first-fix-and-re-run-touches-only-whats-missing">Module 3: caching and reruns</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/03-edgar-text.html#measurement-validity-what-makes-this-an-accounting-course">Module 3: measurement validity</a></span>
+          </div>
           <div class="verify-gate">
             <span class="gate-label">Verify this</span>
             <p>Read the quality report: the failures and the suspiciously short sections, not the headline success rate. Before a text measure enters a main table, run a stratified human audit (~50 filings across measure level, size, and industry) against a written rubric.</p>
@@ -643,6 +665,10 @@
               <span class="chip"><a class="chip-name" href="skills.html?q=econ-visualization"><code>econ-visualization</code></a><a class="chip-dl" href="downloads/skills/econ-visualization.zip" download aria-label="Download econ-visualization zip">↓</a></span>
               <span class="chip"><a class="chip-name" href="skills.html?q=statistical-analysis"><code>statistical-analysis</code></a><a class="chip-dl" href="downloads/skills/statistical-analysis.zip" download aria-label="Download statistical-analysis zip">↓</a></span>
             </div>
+          </div>
+          <div class="tools-row">
+            <span class="tools-label">Course sections</span>
+            <span class="mcp-none"><a href="https://johnmbarrios.com/claude-code-accounting/modules/02-empirical-loop.html#profile-the-data-before-you-plot-it">Module 2: profile the data</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/02-empirical-loop.html#sanity-checks-two-minimum-before-you-sign-off">Module 2: sanity checks</a></span>
           </div>
           <div class="verify-gate">
             <span class="gate-label">Verify this</span>
@@ -669,6 +695,10 @@
             <span class="tools-label">MCP</span>
             <span class="mcp-none">Stata-MCP if the agent drives Stata (see the <a href="index.html#mcp">MCP install guide</a>); otherwise none.</span>
           </div>
+          <div class="tools-row">
+            <span class="tools-label">Course sections</span>
+            <span class="mcp-none"><a href="https://johnmbarrios.com/claude-code-accounting/modules/04-wrds-mcp-scale.html#two-languages-one-answer">Module 4: two languages, one answer</a> · <a href="https://johnmbarrios.com/claude-code-accounting/labs/day4.html#extension-the-stata-bridge">Module 4 lab: the Stata bridge</a></span>
+          </div>
           <div class="verify-gate">
             <span class="gate-label">Verify this</span>
             <p>Check one coefficient or N from the log file against an independent re-run or a hand calculation on a tiny subsample. Confirm FE and cluster choices match <code>DECISIONS.md</code>.</p>
@@ -689,6 +719,10 @@
               <span class="chip"><a class="chip-name" href="skills.html?q=latex-tables"><code>latex-tables</code></a><a class="chip-dl" href="downloads/skills/latex-tables.zip" download aria-label="Download latex-tables zip">↓</a></span>
               <span class="chip"><a class="chip-name" href="skills.html?q=econ-visualization"><code>econ-visualization</code></a><a class="chip-dl" href="downloads/skills/econ-visualization.zip" download aria-label="Download econ-visualization zip">↓</a></span>
             </div>
+          </div>
+          <div class="tools-row">
+            <span class="tools-label">Course sections</span>
+            <span class="mcp-none"><a href="https://johnmbarrios.com/claude-code-accounting/modules/05-writing-verify.html#paper-trails-documentation-is-a-map-not-a-verdict">Module 5: paper trails</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/05-writing-verify.html#no-hand-typed-numbers">Module 5: no hand-typed numbers</a></span>
           </div>
           <div class="verify-gate">
             <span class="gate-label">Verify this</span>
@@ -716,6 +750,10 @@
               <span class="chip"><a class="chip-name" href="skills.html?q=econ-referee"><code>econ-referee</code></a><a class="chip-dl" href="downloads/skills/econ-referee.zip" download aria-label="Download econ-referee zip">↓</a></span>
             </div>
           </div>
+          <div class="tools-row">
+            <span class="tools-label">Course sections</span>
+            <span class="mcp-none"><a href="https://johnmbarrios.com/claude-code-accounting/modules/05-writing-verify.html#editor-not-rewriter">Module 5: editor, not rewriter</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/05-writing-verify.html#the-clean-room-referee">Module 5: the clean-room referee</a> · <a href="https://johnmbarrios.com/claude-code-accounting/modules/05-writing-verify.html#credential-hygiene-the-two-check-audit">Module 5: the credential audit</a></span>
+          </div>
           <div class="verify-gate">
             <span class="gate-label">Verify this</span>
             <p>Cross-check one <code>DECISIONS.md</code> claim against the git commit it cites. Run a credential audit: grep the history for secrets; it should come back empty. On identification, the agent is an editor, not a rewriter: comments only, no ghostwritten argument.</p>
@@ -732,6 +770,7 @@
           <figcaption>Cheap to make, costly to verify: where agent output accumulates debt.</figcaption>
         </figure>
         <p>Pay the debt with the stage gates above, not with more autonomy. Row counts, iron-law filter checks, and date ranges are cheap; run them every time. Human audits of text measures and independent re-runs of headline coefficients are expensive; budget for them before the result enters a main table.</p>
+        <p>The course teaches the same gates as a checklist in its <a href="https://johnmbarrios.com/claude-code-accounting/verification.html#verification-escalates-module-by-module">verification protocol</a>, one module at a time.</p>
       </section>
 
     </div>
@@ -741,6 +780,7 @@
     <div class="container footer-inner">
       <p>MIT License · John Barrios · <a href="index.html">Barrios Skills</a></p>
       <div class="footer-links">
+        <a href="https://johnmbarrios.com/claude-code-accounting/">Course</a>
         <a href="https://github.com/Barrios88/barrios-skills/blob/main/SECURITY.md">Security</a>
         <a href="pipeline.html">Pipeline</a>
         <a href="index.html#mcp">Install</a>
