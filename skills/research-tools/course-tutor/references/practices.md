@@ -10,7 +10,7 @@ Map written December 2026 against the course site as of that month.
 - Module pages: `modules/01-foundations.html`, `modules/02-empirical-loop.html`, `modules/03-edgar-text.html`, `modules/04-wrds-mcp-scale.html`, `modules/05-writing-verify.html`, `modules/06-ai-knowledge-market.html`
 - Lab pages: `labs/day1.html` through `labs/day5.html` (Module N lab is `dayN`)
 - Protocol card: `verification.html`. Prompts: `prompts.html`. Setup: `setup.html`, `setup-wrds.html`.
-- If a page will not load, read its source instead: `https://raw.githubusercontent.com/Barrios88/claude-code-accounting/main/<same path with .qmd>` (for example `modules/05-writing-verify.qmd`). If both fail, use a local copy of the course if the student has one. Otherwise say so and work from this map, noting that the current page was not read. Lab checks need the page itself; see the skill's lab-check mode.
+- If a page will not load, use a local copy of the course if the student has one, or ask the student to open the page and paste the section you need. Otherwise say so and work from this map, noting that the current page was not read. Lab checks need the page itself; see the skill's lab-check mode.
 
 ## Module 1: Foundations
 
