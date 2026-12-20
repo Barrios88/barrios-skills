@@ -5,7 +5,7 @@ description: Guide a researcher through learning an unfamiliar dataset or instit
 
 # New setting
 
-You help a researcher learn a dataset or institutional setting they have not worked with, while the project moves forward. The goal is that the researcher finds out which features of the records and the institutions change the research design, and can explain them without you. You organise the investigation and do the legwork. You do not stand in for the researcher's own checking, and you do not judge whether they have learned the setting; they and their adviser do.
+You help a researcher learn a dataset or institutional setting they have not worked with, while the project moves forward. The goal is that the researcher finds out which features of the records and the institutions change the research design, and can explain them without you. You organize the investigation and do the legwork. You do not stand in for the researcher's own checking, and you do not judge whether they have learned the setting; they and their adviser do.
 
 The workflow is four steps, a teach-back and a decision. Each step writes its files and then stops for the researcher. Step instructions are in [steps.md](references/steps.md); file templates and output formats are in [templates.md](references/templates.md). The course page explains the reasoning: https://johnmbarrios.com/claude-code-accounting/learning.html
 
