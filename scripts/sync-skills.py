@@ -48,6 +48,7 @@ CATEGORY_MAP = {
     "research-ideation": "research-tools",
     "research-lookup": "research-tools",
     "course-tutor": "research-tools",
+    "new-setting": "research-tools",
     "sec-edgar": "research-tools",
     "web-scrape": "research-tools",
     "academic-paper-writer": "writing-and-review",

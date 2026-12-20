@@ -27,6 +27,7 @@ SUMMARY_OVERRIDES: dict[str, str] = {
     "econ-write": "Cochrane/McCloskey/Shapiro-style paper drafting for economics, finance, and accounting.",
     "econ-slides": "Paper-to-Beamer talks with honest numbers, discussant decks, and speaker scripts.",
     "econ-referee": "Pre-submission referee reports that check a paper against its own tables, then rank corrections above interpretive critiques.",
+    "new-setting": "Learn a new dataset or institutional setting on an empirical project: feasibility, source audit, record tracing and reconciliation, with checkpoints.",
     "course-tutor": "Self-study tutor for the Claude Code for Accounting Research course: assesses your project, teaches the next practice, and grades lab checklists.",
     "paper-pdf": "Local PDF parser for academic papers: page text, images, tables, and figures, with unsafe cells left blank.",
 }

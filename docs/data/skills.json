@@ -266,6 +266,14 @@
           "description": "Tutor a student through the Claude Code for Accounting Research course (johnmbarrios.com/claude-code-accounting) on their own research project. Use when the user types /course-tutor, asks to be tutored through the course, asks what to learn next from the course, asks to check a course lab (\"check my Module 3 lab\"), or asks where their project stands against the course's verification protocol. Do not use for incidental mentions of the course, for general Claude Code questions, or for requests to edit the course itself.",
           "summary": "Self-study tutor for the Claude Code for Accounting Research course: assesses your project, teaches the next practice, and grades lab checklists.",
           "added": "2026-12-19"
+        },
+        {
+          "id": "new-setting",
+          "name": "new-setting",
+          "path": "skills/research-tools/new-setting",
+          "description": "Guide a researcher through learning an unfamiliar dataset or institutional setting at the start of an empirical project, using the workflow from the Claude Code for Accounting Research page \"Learning While You Use AI\". Use when the user types /new-setting, says they are starting a project with new data, a new vendor dataset, a foreign or unfamiliar regulation or reporting regime, or asks to audit sources, trace records, check feasibility or reconcile to a benchmark for a new setting. Do not use for routine work in data the user already knows, or for general questions about the course.",
+          "summary": "Learn a new dataset or institutional setting on an empirical project: feasibility, source audit, record tracing and reconciliation, with checkpoints.",
+          "added": "2026-12-19"
         }
       ]
     },
@@ -874,6 +882,16 @@
       "description": "Tutor a student through the Claude Code for Accounting Research course (johnmbarrios.com/claude-code-accounting) on their own research project. Use when the user types /course-tutor, asks to be tutored through the course, asks what to learn next from the course, asks to check a course lab (\"check my Module 3 lab\"), or asks where their project stands against the course's verification protocol. Do not use for incidental mentions of the course, for general Claude Code questions, or for requests to edit the course itself.",
       "curated-by": "John Barrios",
       "summary": "Self-study tutor for the Claude Code for Accounting Research course: assesses your project, teaches the next practice, and grades lab checklists.",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "new-setting",
+      "name": "new-setting",
+      "category": "research-tools",
+      "path": "skills/research-tools/new-setting",
+      "description": "Guide a researcher through learning an unfamiliar dataset or institutional setting at the start of an empirical project, using the workflow from the Claude Code for Accounting Research page \"Learning While You Use AI\". Use when the user types /new-setting, says they are starting a project with new data, a new vendor dataset, a foreign or unfamiliar regulation or reporting regime, or asks to audit sources, trace records, check feasibility or reconcile to a benchmark for a new setting. Do not use for routine work in data the user already knows, or for general questions about the course.",
+      "curated-by": "John Barrios",
+      "summary": "Learn a new dataset or institutional setting on an empirical project: feasibility, source audit, record tracing and reconciliation, with checkpoints.",
       "added": "2026-12-19"
     }
   ],
