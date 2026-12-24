@@ -30,7 +30,7 @@ If you find one, read it and reuse its scope and answers. The current request ta
 
 ## Step 2. Settle scope and storage (first run only)
 
-Tell the student in two or three lines what assessment reads. It reads the project's instruction files, scripts, documentation (`README`, `DECISIONS.md`, `LOG.md`, `PULLS.md`, `AI_USE.md`, `DATA_PROFILE.md`), settings files and git history (commit lists and file names, not full diffs of data or credential files). It does not open data files, credential files or chat histories. Outside the project, it reads only `~/.claude/skills` and `~/.claude/CLAUDE.md`, and only when a practice needs them.
+Tell the student in two or three lines what assessment reads. It reads the project's instruction files, scripts, documentation (`README`, `DECISIONS.md`, `LOG.md`, `PULLS.md`, `AI_USE.md`, `DATA_PROFILE.md`), settings files and git history (commit lists and file names, not full diffs of data or credential files). It also reads small results tables, such as `output/table1.csv`, to compare them with the draft. It does not open data files, credential files or chat histories. Outside the project, it reads only `~/.claude/skills` and `~/.claude/CLAUDE.md`, and only when a practice needs them.
 
 Then ask, in one batch with `AskUserQuestion` when available, only what the request and context have not already settled:
 
@@ -62,6 +62,7 @@ Rules for assessing:
 - **Existence is not use.** A template file is partial. An installed skill is not a skill the student built.
 - **Check acceptance conditions.** Before marking a practice working, check every condition the map lists. If the map entry is thin, read the module section first.
 - **Ask sparingly.** Ask only when the answer would change the recommendation, and mark answers as the student's report.
+- **Data files.** Never open a data file in an assessment or a lab check, whether raw, intermediate or an analysis sample. That covers `head`, `wc`, a row count, and a script that loads the file. Take counts from the scripts, logs, documentation and small summary tables the project already wrote. If a count is recorded nowhere, report that as the finding.
 - **Credentials.** Never open, print or quote `.env` files, `~/.wrds-mcp.env`, secrets in `.mcp.json`, or any password. You may run the committed-file check (`git log --all --full-history --oneline -- '*.env' '*.env.*' '.mcp.json'`), which prints only commit lines. Do not show diffs of files that may hold secrets. The secret search is the student's to run; give them the procedure in [practices.md](references/practices.md#module-5-writing-safety-and-verification) (practice 5.4). To learn which secrets a file holds, ask for their kind ("a WRDS password, an API key, something else?"), never their value.
 - **Licensed data.** Do not paste WRDS-derived values into chat, the progress file or any summary. If a command's output shows such values or a secret, do not repeat them; tell the student which file holds them. Record paths, pass or fail, and the student's notes.
 
